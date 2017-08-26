@@ -6,10 +6,10 @@
 
 这里不介绍word2vec的原理，因为原理介绍的资料网上很多：
 
-作者论文
-word2vec论坛
+[作者论文](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf)
+[word2vec论坛](https://groups.google.com/forum/#!forum/word2vec-toolkit)
 
-作者论文讲的比较简单，推荐一个比较全面的word2vec原理分析
+作者论文讲的比较简单，推荐一个比较全面的[word2vec原理分析](http://www.cnblogs.com/peghoty/p/3857839.html)
 
 最后，由于本人知识有限，错误之处，还望指正。
 
@@ -124,7 +124,7 @@ a:b 与 c:d的cos距离 (man-king woman-queen )
 
 ### 4.4 使用tnse，pca等降维可视化展示
 
-词的分布，推荐用google的tensorboard，可以多视角查看，如果不想搭建服务，直接访问这里。另外可以用python的matplotlib。
+词的分布，推荐用google的[tensorboard](https://www.tensorflow.org/get_started/summaries_and_tensorboard)，可以多视角查看，如果不想搭建服务，直接[访问这里](http://projector.tensorflow.org/)。另外可以用python的matplotlib。
 
 
 ### 4.5 Categorization 分类 看词在每个分类中的概率
@@ -134,9 +134,9 @@ a:b 与 c:d的cos距离 (man-king woman-queen )
 鸟	0.66	0.11	0.13	0.11
 雅阁	0.14	0.23	0.67	0.11
 苹果	0.11	0.65	0.11	0.65
-前三条来自官网的评测方法
+前三条来自官网的[评测方法](https://code.google.com/archive/p/word2vec/)
 
-网上也有相关的word embedding 的评估方法，可以参考这里
+网上也有相关的word embedding 的评估方法，可以[参考这里](http://www.aclweb.org/anthology/D15-1036)
 
 ## 资源
 
